@@ -1,3 +1,3 @@
-# Course Notes: Digital Marketing (private)
+# Course Notes: Digital Marketing
 
 index.html = browser mein kholo, PDF = same layout. Personal study notes (Hinglish). Educational only, not investment, legal or tax advice.
